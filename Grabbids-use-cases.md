@@ -8,3 +8,4 @@
 8. For a given BOLD scan give me corresponding event file.
 9. For a given BOLD/DWI scan give me corresponding SBRef.
 10. For a given BOLD/DWI scan give me corresponding Fieldmap
+11. For a given fieldmap give me a corresponding BOLD/DWI file.
